@@ -216,8 +216,8 @@ function TabPelanggan() {
         title="Komposisi Pelanggan"
         desc={`Total ${fmt(RINGKASAN.total_pelanggan)} pelanggan PAM di seluruh Kalimantan Selatan tahun 2024.`}
       />
-      <FindingBox type="info">
-        <strong>Banjarmasin mendominasi:</strong> 2.001.668 pelanggan rumah tangga di Banjarmasin — setara 69% dari total seluruh provinsi — terpusat di satu kota. Tabalong (284 rb) dan HSS (232 rb) berada di posisi berikutnya, jauh di belakang.
+      <FindingBox type="warn">
+        <strong>Catatan data:</strong> Angka pelanggan di halaman ini disalin apa adanya dari Statistik Air Bersih Provinsi Kalimantan Selatan 2024 (BPS Kalsel, Tabel 13.1). Angka untuk Banjarmasin, Hulu Sungai Selatan dan Tabalong tampak janggal. Pelanggan rumah tangga Banjarmasin tercatat 2.001.668, padahal edisi 2023 mencatat 165.518. Angka Hulu Sungai Selatan naik dari 19.165 menjadi 231.802, dan angka Tabalong (284.519) melebihi jumlah penduduknya. Tabel nasional BPS mencatat total 584.366 pelanggan air bersih di Kalimantan Selatan pada 2024. Kami akan memperbarui angka ini bila BPS menerbitkan koreksi.
       </FindingBox>
 
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '1rem', marginBottom: '1.5rem' }}>
@@ -659,7 +659,7 @@ export default function App() {
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(140px, 1fr))', gap: 10 }}>
             {[
               { icon: Droplets,      label: 'Total produksi',   value: '158,6',       unit: 'juta m³',   note: 'Bjm terbesar: 59,7 jt m³',   color: 'blue'  },
-              { icon: Users,         label: 'Total pelanggan',  value: '3,26',        unit: 'juta',      note: '89% rumah tangga',            color: 'teal'  },
+              { icon: Users,         label: 'Total pelanggan',  value: '3,26',        unit: 'juta',      note: 'Tabel nasional BPS: 584.366 · lihat catatan', color: 'teal'  },
               { icon: AlertTriangle, label: 'Tingkat bocor',    value: pctBocor+'%',  unit: '',          note: '35 juta m³ hilang/tahun',     color: 'red'   },
               { icon: TrendingUp,    label: 'Nilai output',     value: '924,6',       unit: 'miliar Rp', note: 'Nilai tambah: 268 M',         color: 'green' },
               { icon: Gauge,         label: 'Kapasitas efektif',value: '13.470',      unit: 'l/detik',   note: '88% dari kapasitas potensial',color: 'amber' },
